@@ -53,4 +53,5 @@
 | 2026-11-24 | 293 | gemini-3.5-flash-lite, gemini-3.8-flash | 2,4308 zł | 4,9328 zł |
 | 2026-11-25 | 443 | gemini-3.5-flash-lite, gemini-3.8-flash, gemini-4-hydrogen, gemini-4-neon | 3,2317 zł | 8,1645 zł |
 | 2026-11-26 | 51 | gemini-3.5-flash-lite, gemini-4-hydrogen, gemini-4-neon | 0,1772 zł | 8,3416 zł |
-| 2026-11-27 | 66 | gemini-4-hydrogen | 0,1188 zł | 8,4604 zł |
+| 2026-11-27 | 107 | gemini-4-hydrogen | 0,1877 zł | 8,5293 zł |
+| 2026-11-28 | 14 | gemini-4-hydrogen | 0,0225 zł | 8,5519 zł |
