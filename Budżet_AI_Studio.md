@@ -32,10 +32,11 @@
 ---
 
 ## 📅 Dzienne zużycie i koszty (lokalna baza Hermesa)
-- **Kurs USD/PLN:** 4.1002 zł
+- **Kurs USD/PLN:** 4.1175 zł
 
 | Data | Zapytania | Modele | Koszt dnia | Suma miesiąca |
 | :--- | ---: | :--- | ---: | ---: |
 | 2026-12-01 | 12 | gemini-4-hydrogen | 0,0136 zł | 0,0136 zł |
-| 2026-12-02 | 26 | gemini-4-hydrogen | 0,0444 zł | 0,0580 zł |
-| 2026-12-03 | 20 | gemini-4-hydrogen | 0,0261 zł | 0,0841 zł |
+| 2026-12-02 | 26 | gemini-4-hydrogen | 0,0446 zł | 0,0583 zł |
+| 2026-12-03 | 20 | gemini-4-hydrogen | 0,0262 zł | 0,0844 zł |
+| 2026-12-04 | 13 | gemini-4-hydrogen | 0,0245 zł | 0,1089 zł |
