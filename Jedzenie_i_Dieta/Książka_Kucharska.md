@@ -1,3 +1,13 @@
+---
+data: 2026-11-21
+kategoria: Jedzenie i Dieta
+tagi:
+  - jedzenie
+  - dieta
+  - przepisy
+  - indeks
+---
+
 # 🍳 Jedzenie, Dieta i Przepisy
 
 > Indeks przepisów, planów dietetycznych i inspiracji kulinarnych.
@@ -16,3 +26,8 @@
 
 ## 📁 Fizyczny katalog na zdjęcia
 - Zdjęcia dań i przepisów: `Załączniki/Przepisy/`
+
+---
+
+**Powiązane:** [[Szablon_Przepisu]] · [[Zakupy_Lokalne]]
+**Tagi:** #jedzenie #dieta #przepisy #indeks

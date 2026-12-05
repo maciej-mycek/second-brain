@@ -1,3 +1,13 @@
+---
+data: 2026-11-14
+kategoria: Zakupy i Integracje
+tagi:
+  - zakupy
+  - garmin
+  - synchronizacja
+  - hermes
+---
+
 # 🛒 Stan prac nad 3-kierunkową listą zakupów (Garmin Fenix 8, Telefon, Hermes)
 Data zapisu: 2026-11-14
 
@@ -29,3 +39,8 @@ Data zapisu: 2026-11-14
 
 3. **Opcja 3: Przejście na Google Keep lub Todoist**
    - Widżet Google Keep na pulpicie natywnie trzyma skreślone rzeczy na dole, ale wymagałoby to sprawdzenia obsługi Keep na zegarku lub użycia Todoist (który jest natywnie wspierany przez Task Link na Fenixie 8).
+
+---
+
+**Powiązane:** [[Garmin_Fenix_8]] · [[Zakupy]] · [[Zakupy_Lokalne]] · [[Konfiguracja_Serwera]]
+**Tagi:** #zakupy #garmin #synchronizacja #hermes

@@ -1,3 +1,13 @@
+---
+data: 2026-11-12
+kategoria: Finanse i AI
+tagi:
+  - finanse
+  - ai
+  - hermes
+  - budzet
+---
+
 # 💳 Bilans i Koszty Google AI Studio
 
 - **ID konta rozliczeniowego:** `0154C0-2F8CB9-BAEF45`
@@ -28,6 +38,14 @@
 - **Tokeny wejściowe:** 0
 - **Tokeny wyjściowe:** 0
 - **Status alertów:** Powiadomienie na Telegramie wysyłane automatycznie przy przekroczeniu każdego pełnego 1,00 PLN. Od 1 grudnia reset comiesięczny.
+
+---
+
+---
+
+## 🔗 Powiązane
+**Powiązane:** [[Konfiguracja_Serwera]] · [[Zadania]]
+**Tagi:** #finanse #ai #hermes #budzet
 
 ---
 

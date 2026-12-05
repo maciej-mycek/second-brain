@@ -1,7 +1,15 @@
 ---
+data: 2026-11-23
+kategoria: Dom i Gospodarstwo
 nazwa: IKEA Kallax - Przewody i Ethernet
 lokalizacja: Naprzeciwko wejścia / schodów
 typ: Regał IKEA Kallax (4x4 = 16 sześcianów)
+tagi:
+  - dom
+  - szafa
+  - organizacja
+  - kable
+  - elektronika
 ---
 
 # 📦 IKEA Kallax – Przewody i Ethernet
@@ -26,3 +34,8 @@ typ: Regał IKEA Kallax (4x4 = 16 sześcianów)
 - **Przejściówki audio**
 - **Słuchawki**
 - **Stare ładowarki**
+
+---
+
+**Powiązane:** [[Organizacja_Szafy]] · [[Przypomnienia]]
+**Tagi:** #dom #szafa #organizacja #kable #elektronika

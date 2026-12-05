@@ -1,3 +1,12 @@
+---
+data: 2026-11-25
+kategoria: Organizacja
+tagi:
+  - zadania
+  - przypomnienia
+  - organizacja
+---
+
 # 📌 Zadania i Przypomnienia
 
 > 🛒 [[Lista_Zakupów|Przejdź do Listy Zakupów]]
@@ -28,3 +37,7 @@
 
 ## ✅ Zrealizowane / Odwołane
 
+---
+
+**Powiązane:** [[Budżet_AI_Studio]] · [[Przypomnienia]] · [[Sprawy_Bieżące]] · [[Sprawy_Długoterminowe]]
+**Tagi:** #zadania #przypomnienia #organizacja

@@ -1,4 +1,5 @@
 ---
+data: 2026-11-10
 nazwa: Sałatka z kuskusem perłowym, serem bałkańskim i edamame
 kategoria: Sałatka / Lunch / Kolacja
 rodzaj: Danie wegetariańskie / gotowe (inspiracja ze sklepu)
@@ -9,6 +10,11 @@ glowne_skladniki:
   - fasola edamame
   - dip jogurtowy
 zdjecie: "[[Załączniki/Przepisy/Salatka_kuskus_perlowy_edamame.jpg]]"
+tagi:
+  - przepisy
+  - jedzenie
+  - salatka
+  - wegetarianskie
 ---
 
 # Sałatka z kuskusem perłowym, serem typu bałkańskiego, ogórkiem i fasolą edamame
@@ -33,3 +39,8 @@ zdjecie: "[[Załączniki/Przepisy/Salatka_kuskus_perlowy_edamame.jpg]]"
 3. **Warzywa i ser:** Ogórka pokrój w chrupiącą kostkę, ser bałkański pokrój lub pokrusz.
 4. **Dip:** Wymieszaj jogurt ze szczyptą soli, świeżo mielonym pieprzem, kilkoma kroplami soku z cytryny i ewentualnie posiekaną miętą lub koperkiem.
 5. **Połączenie:** W misce połącz ostudzony kuskus, edamame, ogórka i ser bałkański. Podawaj z dipem jogurtowym na wierzchu lub wymieszanym tuż przed jedzeniem.
+
+---
+
+**Powiązane:** [[Książka_Kucharska]] · [[Zakupy_Lokalne]]
+**Tagi:** #przepisy #jedzenie #salatka #wegetarianskie

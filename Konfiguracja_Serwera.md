@@ -1,3 +1,13 @@
+---
+data: 2026-11-26
+kategoria: Infrastruktura i Serwer
+tagi:
+  - serwer
+  - hermes
+  - konfiguracja
+  - linux
+---
+
 # Konfiguracja Serwera
 
 *Ostatnia aktualizacja: 2026-11-26*
@@ -20,3 +30,8 @@
 
 ## Second Brain (Obsidian)
 - **Katalog notatek:** `/home/maciek/Desktop/second brain/second brain/`
+
+---
+
+**Powiązane:** [[Budżet_AI_Studio]] · [[Status_Synchronizacji_Zakupow]] · [[Testy_Infrastruktury]]
+**Tagi:** #serwer #hermes #konfiguracja #linux

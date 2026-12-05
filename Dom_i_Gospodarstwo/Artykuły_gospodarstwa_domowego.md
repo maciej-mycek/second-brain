@@ -1,3 +1,12 @@
+---
+data: 2026-11-14
+kategoria: Dom i Gospodarstwo
+tagi:
+  - dom
+  - zakupy
+  - kuchnia
+---
+
 # 🏠 Artykuły gospodarstwa domowego
 
 ## 🗑️ Worki na śmieci (Kuchnia)
@@ -6,3 +15,8 @@
 
 ---
 *Utworzone automatycznie na podstawie notatki głosowej.*
+
+---
+
+**Powiązane:** [[Zakupy]] · [[Zakupy_Lokalne]]
+**Tagi:** #dom #zakupy #kuchnia

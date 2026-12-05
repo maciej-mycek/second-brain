@@ -1,3 +1,13 @@
+---
+data: 2026-11-07
+kategoria: Testy
+tagi:
+  - test
+  - infrastruktura
+  - hermes
+  - stt
+---
+
 # 🧪 Testy i próby działania infrastruktury
 
 - **Data i czas:** 7 listopada 2026 r.
@@ -13,3 +23,8 @@
 
 ## Treść zarejestrowana
 > *„To jest tylko próba mikrofonu (...) możesz to zapisać jako testy i próby działania infrastruktury. Ten test ma sprawdzić, czy działa pasek postępu wysyłania, przetwarzania notatki, realizacji zapisu i czy będzie pokazywał, że jest status zrealizowany, gotowy zapis.”*
+
+---
+
+**Powiązane:** [[Konfiguracja_Serwera]] · [[Pierwszy_Test]] · [[Drugi_Test]] · [[3_Notatka_Testowa]] · [[4_Notatka_Testowa]]
+**Tagi:** #test #infrastruktura #hermes #stt

@@ -1,3 +1,13 @@
+---
+data: 2026-11-14
+kategoria: Sprzęt
+tagi:
+  - sprzet
+  - garmin
+  - zakupy
+  - integracje
+---
+
 # ⌚ Garmin Fenix 8 AMOLED - Konfiguracja i Integracje
 
 - **Właściciel / Konto Google**: `konto.tanie.ai@gmail.com`
@@ -6,3 +16,8 @@
 - **Zsynchronizowana lista zakupów**: `Lista zakupów` (Google Tasks <-> `Zakupy.md` <-> Widżet Telefonu)
 - **Skrypt synchronizacji na serwerze**: `/home/maciek/.hermes/scripts/shopping_sync.py`
 - **Usługa systemowa**: `hermes-shopping-sync.service`
+
+---
+
+**Powiązane:** [[Status_Synchronizacji_Zakupow]] · [[Zakupy_Lokalne]] · [[Zakupy]] · [[Katalog_Sprzętu]] · [[Konfiguracja_Serwera]]
+**Tagi:** #sprzet #garmin #zakupy #integracje

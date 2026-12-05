@@ -1,4 +1,5 @@
 ---
+data: 2026-11-10
 nazwa: Logitech G602
 kategoria: Komputerowy
 typ: Mysz bezprzewodowa
@@ -8,6 +9,11 @@ data_zakupu: nieznana (używana od dłuższego czasu)
 stan: Wycofany / Do wymiany
 numer_seryjny: 
 zdjecie: "[[Załączniki/Sprzęt/Logitech_G602.jpg]]"
+tagi:
+  - sprzet
+  - komputer
+  - peryfieria
+  - mysz
 ---
 
 # Logitech G602
@@ -25,3 +31,8 @@ zdjecie: "[[Załączniki/Sprzęt/Logitech_G602.jpg]]"
 ## Notatki
 - Zastępowana przez nowy model.
 - Zapisana jako pierwszy wpis w katalogu sprzętowym Second Brain.
+
+---
+
+**Powiązane:** [[Katalog_Sprzętu]] · [[Zakupy]]
+**Tagi:** #sprzet #komputer #peryfieria #mysz

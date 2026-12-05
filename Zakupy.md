@@ -1,3 +1,11 @@
+---
+data: 2026-11-15
+kategoria: Zakupy
+tagi:
+  - zakupy
+  - lista
+---
+
 # 🛒 Lista Zakupów
 
 ## Do kupienia:
@@ -10,3 +18,8 @@
 ---
 ## Kupione / W koszyku:
 - [x] ~~Test~~
+
+---
+
+**Powiązane:** [[Lista_Zakupów]] · [[Artykuły_gospodarstwa_domowego]] · [[Logitech_G602]] · [[Status_Synchronizacji_Zakupow]]
+**Tagi:** #zakupy #lista

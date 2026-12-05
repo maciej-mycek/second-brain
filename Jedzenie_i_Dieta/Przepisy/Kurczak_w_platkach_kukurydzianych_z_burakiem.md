@@ -1,9 +1,15 @@
 ---
+data: 2026-11-21
 nazwa: Kurczak w płatkach kukurydzianych z burakiem i ziemniakami
 kategoria: Obiad
 czas_przygotowania: ok. 40-50 min
 zrodlo: Zdjęcie przepisu
 zdjecie: "[[Załączniki/Przepisy/Kurczak_w_platkach_z_burakiem.jpg]]"
+tagi:
+  - przepisy
+  - jedzenie
+  - obiad
+  - kurczak
 ---
 
 # Kurczak w płatkach kukurydzianych z burakiem i ziemniakami
@@ -37,3 +43,8 @@ zdjecie: "[[Załączniki/Przepisy/Kurczak_w_platkach_z_burakiem.jpg]]"
 3. **Dodatki:** Ugotuj lub upiecz buraka (150 g).
 4. **Sos czosnkowy:** W miseczce wymieszaj jogurt grecki (75 g), majonez (15 g), przeciśnięty przez praskę czosnek, sok z cytryny oraz pieprz.
 5. **Podanie:** Podawaj chrupiącego kurczaka w płatkach z pieczonymi ziemniakami, marchewką, burakiem i sosem czosnkowym.
+
+---
+
+**Powiązane:** [[Książka_Kucharska]] · [[Zakupy_Lokalne]]
+**Tagi:** #przepisy #jedzenie #obiad #kurczak

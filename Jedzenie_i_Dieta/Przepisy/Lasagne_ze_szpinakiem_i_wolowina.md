@@ -1,9 +1,15 @@
 ---
+data: 2026-11-19
 nazwa: Lasagne ze szpinakiem i wołowiną
 kategoria: Obiad / Kolacja
 czas_przygotowania: ok. 45-60 min
 zrodlo: Zdjęcie listy składników (przepis na lasagne)
 zdjecie: "[[Załączniki/Przepisy/Lasagne_skladniki.jpg]]"
+tagi:
+  - przepisy
+  - jedzenie
+  - obiad
+  - lasagne
 ---
 
 # Lasagne ze szpinakiem i wołowiną
@@ -32,3 +38,8 @@ zdjecie: "[[Załączniki/Przepisy/Lasagne_skladniki.jpg]]"
 3. **Szpinak:** Świeży szpinak możesz lekko poddusić na patelni lub dodać bezpośrednio w warstwach.
 4. **Składanie:** W naczyniu żaroodpornym ukrywaj warstwami: sos mięsny, szpinak i płaty makaronu lasagne.
 5. **Zapiekanie:** Posyp na wierzch tartą mozzarellą (100 g) i piecz w piekarniku nagrzanym do 180°C przez ok. 30–35 minut.
+
+---
+
+**Powiązane:** [[Książka_Kucharska]] · [[Zakupy_Lokalne]]
+**Tagi:** #przepisy #jedzenie #obiad #lasagne

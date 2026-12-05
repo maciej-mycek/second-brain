@@ -1,4 +1,5 @@
 ---
+data: 2026-11-10
 nazwa: Nazwa Przedmiotu
 kategoria: Komputerowy / Domowy_i_Warsztat
 data_zakupu: YYYY-MM-DD
@@ -8,6 +9,10 @@ numer_seryjny: "SN-XXXXX"
 stan: Nowy / Używany / Wycofany
 gwarancja_do: YYYY-MM-DD
 faktura_paragon: "[[Załączniki/Faktury_i_Paragony/plik.jpg]]"
+tagi:
+  - szablon
+  - sprzet
+  - gwarancja
 ---
 
 # {{nazwa}}
@@ -28,4 +33,9 @@ faktura_paragon: "[[Załączniki/Faktury_i_Paragony/plik.jpg]]"
 ![[Załączniki/Sprzęt/plik.jpg]]
 
 ## Uwagi i historia
-- 
+-
+
+---
+
+**Powiązane:** [[Katalog_Sprzętu]] · [[Baza_Urzadzen]]
+**Tagi:** #szablon #sprzet #gwarancja
