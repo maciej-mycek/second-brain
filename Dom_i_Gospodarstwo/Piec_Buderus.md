@@ -8,15 +8,21 @@ tagi:
   - liczniki
 ---
 
-# Piec Buderus — Liczniki pracy
+# Piec Buderus — Liczniki pracy (Informacja systemowa)
 
-Notatka do śledzenia roboczogodzin oraz liczby odpaleń palnika.
+Notatka do śledzenia roboczogodzin oraz liczby startów palnika (w menu producenta: **Informacja systemowa**).
 
-## Historia odczytów
+**Ostatnia aktualizacja:** 2026-12-05
 
-| Data | Godziny pracy [h] | Odpalenia palnika | Uwagi |
+## Aktualny stan
+- **Czas pracy palnika:** 9782 h
+- **Liczba startów palnika:** 30500
+
+## Dziennik zmian (Historia odczytów)
+
+| Data | Czas pracy palnika [h] | Liczba startów palnika | Uwagi |
 | :--- | :--- | :--- | :--- |
-| 2026-12-05 | 3780 | 30500 | Stan początkowy |
+| 2026-12-05 | 9782 | 30500 | Korekta czasu pracy palnika (poprzednio 3780 h); stan startów bez zmian |
 
 ---
 

@@ -20,3 +20,5 @@ tagi:
 
 **Powiązane:** [[Zadania]] · [[Sprawy_Bieżące]] · [[IKEA_Kallax_Kable]]
 **Tagi:** #przypomnienia #zadania #auto
+- [ ] odpowiedź agfa/fv paliwo ford/fv Bartka rozliczenie/nadgodziny $ zaległe (2026-12-07 09:30) — *dodano: 2026-12-05 11:59*
+- [ ] Odczyt licznika gazu (Test Kondensacji Pieca, max CO 48°C, pogoda 20-820 Lublin) (Start: 2026-12-05 20:00 | Co 48h | Telegram + Kalendarz Google) — *dodano: 2026-12-05 12:47*
