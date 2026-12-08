@@ -22,3 +22,4 @@ tagi:
 **Tagi:** #przypomnienia #zadania #auto
 - [ ] odpowiedź agfa/fv paliwo ford/fv Bartka rozliczenie/nadgodziny $ zaległe (2026-12-07 09:30) — *dodano: 2026-12-05 11:59*
 - [ ] Odczyt licznika gazu (Test Kondensacji Pieca, max CO 48°C, pogoda 20-820 Lublin) (Start: 2026-12-05 20:00 | Co 48h | Telegram + Kalendarz Google) — *dodano: 2026-12-05 12:47*
+- [ ] Wybór prezentu od strony Oli (2026-12-08 10:00 (co 20 min)) — *dodano: 2026-12-07 21:49*
