@@ -8,9 +8,9 @@ tagi:
   - remont
 ---
 
-# 📏 Wymiary Domowe
+# 📏 Wymiary Domowe (Zakładowa 16, Lublin)
 
-## 🛁 Łazienka
+## 🛁 Łazienka (Zakładowa 16)
 - **Wysokość łazienki:** **2502 mm** (2,502 m)
 - **Szerokość łazienki:** **1135 mm** (1,135 m)
 - **Długość łazienki:** **2447 mm** (2,447 m)

@@ -23,3 +23,7 @@ tagi:
 - [ ] odpowiedź agfa/fv paliwo ford/fv Bartka rozliczenie/nadgodziny $ zaległe (2026-12-07 09:30) — *dodano: 2026-12-05 11:59*
 - [ ] Odczyt licznika gazu (Test Kondensacji Pieca, max CO 48°C, pogoda 20-820 Lublin) (Start: 2026-12-05 20:00 | Co 48h | Telegram + Kalendarz Google) — *dodano: 2026-12-05 12:47*
 - [ ] Wybór prezentu od strony Oli (2026-12-08 10:00 (co 20 min)) — *dodano: 2026-12-07 21:49*
+- [ ] telefon stryjek wózek transportowy (za 15 min (co 5 min)) — *dodano: 2026-12-08 15:52*
+- [ ] Telefon Kia ubezpieczenie (2026-12-08 17:50 (co 15 min)) — *dodano: 2026-12-08 16:26*
+- [ ] Kontener śmieci (2026-12-08 20:00, 20:20, 20:40) — *dodano: 2026-12-08 18:12*
+- [ ] Tanie AI / tańsze pakiety Gemini (https://oliwier1.pl/) (2027-03-05 09:00 (co 15 min)) — *dodano: 2026-12-08 19:51*
