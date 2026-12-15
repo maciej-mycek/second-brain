@@ -27,3 +27,4 @@ tagi:
 - [ ] Telefon Kia ubezpieczenie (2026-12-08 17:50 (co 15 min)) — *dodano: 2026-12-08 16:26*
 - [ ] Kontener śmieci (2026-12-08 20:00, 20:20, 20:40) — *dodano: 2026-12-08 18:12*
 - [ ] Tanie AI / tańsze pakiety Gemini (https://oliwier1.pl/) (2027-03-05 09:00 (co 15 min)) — *dodano: 2026-12-08 19:51*
+- [ ] Kia wypowiedzenie OC (2026-12-14 22:00 (co 15 min)) — *dodano: 2026-12-14 18:32*
