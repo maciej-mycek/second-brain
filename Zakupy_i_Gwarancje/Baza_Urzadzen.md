@@ -21,3 +21,4 @@ tagi:
 
 **Powiązane:** [[Katalog_Sprzętu]] · [[Szablon_Sprzętu]]
 **Tagi:** #gwarancja #zakupy #sprzet #indeks
+| [[Kołdra MERINO light 155x200]] | `Inne` | 2026-12-09 | **2028-12-09** | `-` | 395.00 PLN |
