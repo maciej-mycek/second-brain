@@ -29,3 +29,5 @@ tagi:
 - [ ] Tanie AI / tańsze pakiety Gemini (https://oliwier1.pl/) (2027-03-05 09:00 (co 15 min)) — *dodano: 2026-12-08 19:51*
 - [ ] Kia wypowiedzenie OC (2026-12-14 22:00 (co 15 min)) — *dodano: 2026-12-14 18:32*
 - [ ] Naklejki i etykiety prezentowe (14:20 (co 15 min)) — *dodano: 2026-12-17 10:39*
+- [ ] fv Bartek (codziennie 09:30 (co 15 min)) — *dodano: 2026-12-18 05:42*
+- [ ] kawa Ola (2026-12-18 09:15 (co 15 min)) — *dodano: 2026-12-18 08:50*
