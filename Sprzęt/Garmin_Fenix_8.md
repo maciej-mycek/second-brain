@@ -1,5 +1,5 @@
 ---
-data: 2026-11-14
+data: 2026-12-19
 kategoria: Sprzęt
 tagi:
   - sprzet
@@ -10,10 +10,10 @@ tagi:
 
 # ⌚ Garmin Fenix 8 AMOLED - Konfiguracja i Integracje
 
-- **Właściciel / Konto Google**: `konto.tanie.ai@gmail.com`
-- **Aplikacja do List Zadań i Zakupów**: Task Link (WCH Apps)
-- **Panel zarządzania WCH Apps**: [Link do panelu konfiguracyjnego](https://wchapps.com/app?watchAppId=f851eae5-b781-42de-9456-39d5b75deddd)
-- **Zsynchronizowana lista zakupów**: `Lista zakupów` (Google Tasks <-> `Zakupy.md` <-> Widżet Telefonu)
+- **Właściciel / Konto Google**: `antyspamowo@gmail.com`
+- **Aplikacja do List Zadań i Zakupów**: ComingUp (oficjalna darmowa aplikacja Garmin Connect IQ)
+- **Link Connect IQ**: [ComingUp w Connect IQ Store](https://apps.garmin.com/apps/8342f639-335c-4833-b295-50312db331c3)
+- **Zsynchronizowana lista zakupów**: `Zakupy Lokalne` (Google Tasks <-> `Zakupy_Lokalne.md` <-> Widżet Telefonu <-> ComingUp na Garmin Fenix 8)
 - **Skrypt synchronizacji na serwerze**: `/home/maciek/.hermes/scripts/shopping_sync.py`
 - **Usługa systemowa**: `hermes-shopping-sync.service`
 

@@ -1,19 +1,16 @@
----
-data: 2026-11-28
-kategoria: Zakupy
-tagi:
-  - zakupy
-  - lokalne
-  - garmin
----
-
 # 🛒 Zakupy Lokalne
 
-**Powiązane:** [[Zakupy]] · [[Zakupy_Online]] · [[Garmin_Fenix_8]] · [[Status_Synchronizacji_Zakupow]]
-**Tagi:** #zakupy #lokalne #garmin
-
 ## Do kupienia:
+- [ ] Cebula (100 g)
+- [ ] Seler naciowy (60 g)
+- [ ] Twaróg półtłusty (450 g)
+- [ ] Jogurty naturalne
+- [ ] Pierś z kurczaka (300 g)
+- [ ] Szynka
+- [ ] Ser
+- [ ] Passata pomidorowa (250 g)
+- [ ] Koncentrat pomidorowy (30 g)
+- [ ] Mąka pszenna (200 g)
 
 ---
 ## Kupione / W koszyku:
-- [x] ~~900 ml sodastream~~

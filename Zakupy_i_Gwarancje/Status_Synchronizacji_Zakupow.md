@@ -1,5 +1,5 @@
 ---
-data: 2026-11-14
+data: 2026-12-19
 kategoria: Zakupy i Integracje
 tagi:
   - zakupy
@@ -9,17 +9,17 @@ tagi:
 ---
 
 # 🛒 Stan prac nad 3-kierunkową listą zakupów (Garmin Fenix 8, Telefon, Hermes)
-Data zapisu: 2026-11-14
+Data aktualizacji: 2026-12-19
 
 ## Co zostało już wdrożone i działa w 100%:
 1. **Laptop / Hermes:**
-   - Działa usługa systemowa w tle: `hermes-shopping-sync.service` (synchronizuje Google Tasks z plikiem `/home/maciek/Desktop/second brain/second brain/Zakupy.md`).
+   - Działa usługa systemowa w tle: `hermes-shopping-sync.service` (synchronizuje Google Tasks z plikiem `/home/maciek/Desktop/second brain/second brain/Zakupy_Lokalne.md` oraz `Zakupy_Online.md`).
    - Skrypt zarządzający: `/home/maciek/.hermes/scripts/shopping_sync.py` (obsługuje dodawanie, odznaczanie, usuwanie i czyszczenie).
    - Hermes w `SOUL.md` ma regułę: gdy wyślesz na Telegramie zdjęcie (kartki, lodówki, zrzutu ekranu), analizuje je Vision i zasila listę zakupów.
-   - Połączone konto Google: `konto.tanie.ai@gmail.com`.
+   - Połączone konto Google: `antyspamowo@gmail.com` (aplikacja OAuth w trybie produkcyjnym — bezterminowy `refresh_token`).
 2. **Garmin Fenix 8:**
-   - Połączony przez Task Link (WCH Apps): `https://wchapps.com/app?watchAppId=f851eae5-b781-42de-9456-39d5b75deddd`.
-   - Zsynchronizowana lista: `Lista zakupów`.
+   - Połączony przez darmową oficjalną aplikację **ComingUp** (Connect IQ): `https://apps.garmin.com/apps/8342f639-335c-4833-b295-50312db331c3`.
+   - Zsynchronizowana lista: `Zakupy Lokalne`.
 
 ---
 
