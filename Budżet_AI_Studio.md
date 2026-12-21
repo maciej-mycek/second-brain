@@ -72,4 +72,5 @@ tagi:
 | 2026-12-16 | 6 | gemini-4-hydrogen | 0,0090 zł | 1,3047 zł |
 | 2026-12-17 | 11 | gemini-4-hydrogen | 0,0176 zł | 1,3223 zł |
 | 2026-12-18 | 6 | gemini-4-hydrogen | 0,0194 zł | 1,3418 zł |
-| 2026-12-19 | 36 | gemini-4-hydrogen, gemini-4-neon | 0,0935 zł | 1,4353 zł |
+| 2026-12-19 | 57 | gemini-4-hydrogen, gemini-4-neon | 0,1620 zł | 1,5037 zł |
+| 2026-12-20 | 1 | gemini-4-hydrogen | 0,0066 zł | 1,5103 zł |
