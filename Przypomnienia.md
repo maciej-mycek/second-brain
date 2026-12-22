@@ -31,3 +31,6 @@ tagi:
 - [ ] Naklejki i etykiety prezentowe (14:20 (co 15 min)) — *dodano: 2026-12-17 10:39*
 - [ ] fv Bartek (codziennie 09:30 (co 15 min)) — *dodano: 2026-12-18 05:42*
 - [ ] kawa Ola (2026-12-18 09:15 (co 15 min)) — *dodano: 2026-12-18 08:50*
+- [ ] Zamów taśmę delfin z payback (2026-12-23 09:00 (co 15 min)) — *dodano: 2026-12-21 12:18*
+- [ ] alab telefon badania do kiedy (2026-12-23 14:40 (co 15 min)) — *dodano: 2026-12-21 12:20*
+- [ ] sąd info geodezja (2026-12-22 14:35 (co 15 min)) — *dodano: 2026-12-21 12:20*

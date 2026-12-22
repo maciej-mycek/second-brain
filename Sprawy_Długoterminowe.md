@@ -11,6 +11,9 @@ tagi:
 # 🎯 Sprawy Długoterminowe
 
 ## Do realizacji (cele i projekty):
+- [ ] Rituals dla Oli
+- [ ] Działka - zadzwonić do sądu (geodezja)
+- [ ] Drzwi Norki - korekta
 - [ ] Przykładowy projekt długoterminowy
 
 ---

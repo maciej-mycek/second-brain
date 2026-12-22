@@ -50,27 +50,28 @@ tagi:
 ---
 
 ## 📅 Dzienne zużycie i koszty (lokalna baza Hermesa)
-- **Kurs USD/PLN:** 4.1458 zł
+- **Kurs USD/PLN:** 4.1420 zł
 
 | Data | Zapytania | Modele | Koszt dnia | Suma miesiąca |
 | :--- | ---: | :--- | ---: | ---: |
 | 2026-12-01 | 12 | gemini-4-hydrogen | 0,0137 zł | 0,0137 zł |
-| 2026-12-02 | 26 | gemini-4-hydrogen | 0,0449 zł | 0,0587 zł |
-| 2026-12-03 | 20 | gemini-4-hydrogen | 0,0264 zł | 0,0850 zł |
-| 2026-12-04 | 64 | gemini-4-hydrogen, gemini-4-neon | 0,1459 zł | 0,2310 zł |
-| 2026-12-05 | 92 | gemini-4-hydrogen, gemini-4-neon | 0,2895 zł | 0,5204 zł |
-| 2026-12-06 | 2 | gemini-4-hydrogen | 0,0031 zł | 0,5236 zł |
-| 2026-12-07 | 94 | gemini-4-hydrogen, gemini-4-neon | 0,2818 zł | 0,8053 zł |
-| 2026-12-08 | 89 | gemini-4-hydrogen | 0,1909 zł | 0,9962 zł |
-| 2026-12-09 | 16 | gemini-4-hydrogen | 0,0281 zł | 1,0243 zł |
-| 2026-12-10 | 33 | gemini-4-hydrogen | 0,0746 zł | 1,0990 zł |
-| 2026-12-11 | 0 | — | 0,0000 zł | 1,0990 zł |
-| 2026-12-12 | 14 | gemini-4-hydrogen | 0,0476 zł | 1,1466 zł |
-| 2026-12-13 | 17 | gemini-4-hydrogen | 0,0438 zł | 1,1903 zł |
-| 2026-12-14 | 27 | gemini-4-hydrogen | 0,0789 zł | 1,2692 zł |
-| 2026-12-15 | 20 | gemini-4-hydrogen | 0,0265 zł | 1,2957 zł |
-| 2026-12-16 | 6 | gemini-4-hydrogen | 0,0090 zł | 1,3047 zł |
-| 2026-12-17 | 11 | gemini-4-hydrogen | 0,0176 zł | 1,3223 zł |
-| 2026-12-18 | 6 | gemini-4-hydrogen | 0,0194 zł | 1,3418 zł |
-| 2026-12-19 | 57 | gemini-4-hydrogen, gemini-4-neon | 0,1620 zł | 1,5037 zł |
-| 2026-12-20 | 1 | gemini-4-hydrogen | 0,0066 zł | 1,5103 zł |
+| 2026-12-02 | 26 | gemini-4-hydrogen | 0,0449 zł | 0,0586 zł |
+| 2026-12-03 | 20 | gemini-4-hydrogen | 0,0263 zł | 0,0849 zł |
+| 2026-12-04 | 64 | gemini-4-hydrogen, gemini-4-neon | 0,1458 zł | 0,2308 zł |
+| 2026-12-05 | 92 | gemini-4-hydrogen, gemini-4-neon | 0,2892 zł | 0,5199 zł |
+| 2026-12-06 | 2 | gemini-4-hydrogen | 0,0031 zł | 0,5231 zł |
+| 2026-12-07 | 94 | gemini-4-hydrogen, gemini-4-neon | 0,2815 zł | 0,8046 zł |
+| 2026-12-08 | 89 | gemini-4-hydrogen | 0,1907 zł | 0,9953 zł |
+| 2026-12-09 | 16 | gemini-4-hydrogen | 0,0281 zł | 1,0234 zł |
+| 2026-12-10 | 33 | gemini-4-hydrogen | 0,0746 zł | 1,0979 zł |
+| 2026-12-11 | 0 | — | 0,0000 zł | 1,0979 zł |
+| 2026-12-12 | 14 | gemini-4-hydrogen | 0,0476 zł | 1,1455 zł |
+| 2026-12-13 | 17 | gemini-4-hydrogen | 0,0437 zł | 1,1892 zł |
+| 2026-12-14 | 27 | gemini-4-hydrogen | 0,0788 zł | 1,2681 zł |
+| 2026-12-15 | 20 | gemini-4-hydrogen | 0,0265 zł | 1,2946 zł |
+| 2026-12-16 | 6 | gemini-4-hydrogen | 0,0090 zł | 1,3035 zł |
+| 2026-12-17 | 11 | gemini-4-hydrogen | 0,0176 zł | 1,3211 zł |
+| 2026-12-18 | 6 | gemini-4-hydrogen | 0,0194 zł | 1,3405 zł |
+| 2026-12-19 | 57 | gemini-4-hydrogen, gemini-4-neon | 0,1618 zł | 1,5023 zł |
+| 2026-12-20 | 1 | gemini-4-hydrogen | 0,0065 zł | 1,5089 zł |
+| 2026-12-21 | 21 | gemini-4-hydrogen | 0,0264 zł | 1,5353 zł |
